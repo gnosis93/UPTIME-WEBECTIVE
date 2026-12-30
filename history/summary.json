@@ -140,10 +140,10 @@
     "url": "https://portainer.webective.com/",
     "icon": "https://icons.duckduckgo.com/ip3/portainer.webective.com.ico",
     "slug": "portainer",
-    "status": "up",
+    "status": "down",
     "uptime": "98.06%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "94.89%",
     "time": 591,
@@ -176,7 +176,8 @@
       "2026-10-26": 1440,
       "2026-10-25": 1440,
       "2026-10-24": 1440,
-      "2026-10-23": 152
+      "2026-10-23": 152,
+      "2026-12-30": 1
     }
   },
   {
@@ -196,7 +197,7 @@
     "timeMonth": 416,
     "timeYear": 429,
     "dailyMinutesDown": {
-      "2026-12-30": 4,
+      "2026-12-30": 457,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
